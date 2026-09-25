@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Megdan — CTF Competition Toolkit
 
 > *Megdan* — the historic Macedonian field of contest, where duels and competitions were decided.
@@ -70,7 +69,3 @@ All tools are in active development. Placeholder releases are live on PyPI.
 ## Author
 
 GitHub: [ShadowStrike-CTF](https://github.com/ShadowStrike-CTF)
-=======
-# Megdan
-CTF competition toolkit for digital forensics practitioners
->>>>>>> d94977857eb508174c03097159f5bd4d9a7f9cd2
