@@ -69,3 +69,7 @@ All tools are in active development. Placeholder releases are live on PyPI.
 ## Author
 
 GitHub: [ShadowStrike-CTF](https://github.com/ShadowStrike-CTF)
+
+---
+
+© 2026 ShadowStrike. All rights reserved. Aut Viam Inveniam Aut Faciam
